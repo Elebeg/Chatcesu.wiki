@@ -20,6 +20,6 @@
 `#d9d9d9` - Cinza
 `#0097b2` - Azul
 
-** [Logo](https://www.canva.com/design/DAGTHmIXRhc/kpz2U7tq6y0VS02ZpsEodA/edit)**
+**[Logo](https://www.canva.com/design/DAGTHmIXRhc/kpz2U7tq6y0VS02ZpsEodA/edit)**
 
 *Obs: É necessário remover o fundo, você pode utilizar o [removebg](https://www.remove.bg/pt-br)*
