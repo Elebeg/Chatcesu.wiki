@@ -16,6 +16,8 @@
 
 **[Discord](https://discord.gg/MdBkfDyt)**
 
+**[Figma](https://www.figma.com/design/nTRy4iQ7dQqlg8QGVRJrbb/CesuChat?node-id=0-1&t=pSzSG14OBPXftpSk-1)**
+
 **Paleta de cores**:
 `#d9d9d9` - Cinza
 `#0097b2` - Azul
