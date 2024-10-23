@@ -10,11 +10,11 @@
 
 ### Informações Básicas:
 
-**Repositório**: https://github.com/Elebeg/Chatcesu
+**[Repositório](https://github.com/Elebeg/Chatcesu)**;
 
-**Trello**: https://trello.com/invite/b/6711a0eb4750f93b47df68c3/ATTI6d888a9883c5a99c763dc9bfc64f12a3F7ACD206/cesuchat
+**[Trello](https://trello.com/invite/b/6711a0eb4750f93b47df68c3/ATTI6d888a9883c5a99c763dc9bfc64f12a3F7ACD206/cesuchat)**;
 
-**Discord**: https://discord.gg/MdBkfDyt
+**[Discord](https://discord.gg/MdBkfDyt)**;
 
 **Paleta de cores**:
 `#d9d9d9` - Cinza
